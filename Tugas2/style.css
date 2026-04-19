@@ -1,0 +1,24 @@
+.content-wrapper {
+    margin-top: 56px;
+}
+
+.d-flex {
+    margin-top: 56px;
+}
+
+#sidebar {
+    width: 280px;
+    height: calc(100vh - 56px);
+    top: 56px;
+    overflow-y: auto;
+}
+
+@media (min-width: 992px) {
+    #sidebar {
+    width: 280px;
+    height: calc(100vh - 56px);
+    position: sticky;
+    top: 56px;
+    overflow-y: auto;
+}
+}
